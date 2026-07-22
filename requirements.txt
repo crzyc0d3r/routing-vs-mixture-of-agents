@@ -1,0 +1,3 @@
+# The offline demo/benchmark run on the Python 3.10+ standard library alone.
+# Install this only for --live mode against an OpenAI-compatible API:
+openai>=1.40
