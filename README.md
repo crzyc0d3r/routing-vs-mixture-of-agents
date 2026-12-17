@@ -55,7 +55,7 @@ TOTAL router: 6 calls,  ~N tokens, $X, critical path T1
 TOTAL moa   : 24 calls, ~4N tokens, $4X, critical path T2
 ```
 
-Routing's bill scales with requests; MoA's scales with requests × (proposers + 1). Compare the measured cost of each approach and decide whether the quality gain on *your* workload justifies its multiplier — this harness is the scaffolding for answering that with your own prompts and a judge of your choice.
+For $`R`$ requests and $`P`$ proposers, routing makes $`R`$ model calls and MoA makes $`R(P+1)`$, including one aggregation call per request. Compare the measured cost of each approach and decide whether the quality gain on *your* workload justifies its multiplier — this harness is the scaffolding for answering that with your own prompts and a judge of your choice.
 
 ## Upstream references
 
